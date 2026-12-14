@@ -10,4 +10,3 @@ A console-based Tic-Tac-Toe game built using Object-Oriented Programming (OOP) p
 - [Hazem Ali Atef](https://github.com/hazemali1107)
 - [Khaled Magdy Mohamed](https://github.com/KhaledMagdy-1)
 - [Karim Mahmoud Elawady Hamed](https://github.com/karimelawadi)
-- [Hisham Reda Farhat Mohamed Elsharkawy](https://github.com/Hisham11635)
